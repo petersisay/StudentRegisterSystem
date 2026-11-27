@@ -220,5 +220,4 @@ http://localhost:8080/StudentRegistrationApp/
 
 **Course:** Advanced Java Programming
 
-**Project Type:** Academic / Learning Project
-
+**Project Type:** Academic
